@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sumi: #0a0a0a;
+  --color-sumi-light: #151515;
+  --color-kin: #C9A96E;
+  --color-kin-bright: #D4B97A;
+  --color-kin-dim: #9A7B4F;
+  --color-shu: #8B3A3A;
+  --color-shu-bright: #A04545;
+  --color-washi: #F0E6D3;
+  --color-washi-dark: #D9CCBA;
+
+  --font-mincho: "Zen Old Mincho", serif;
+  --font-gothic: "Zen Maru Gothic", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0a0a0a;
+}
+
+body {
+  font-family: var(--font-gothic);
+  color: #F0E6D3;
+  background-color: #0a0a0a;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(201, 169, 110, 0.4);
+  color: #F0E6D3;
+}
+
+/* ===== Hero ===== */
+@keyframes hero-fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-line-grow {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Scroll reveal ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+/* ===== Decorative line ===== */
+.gold-line {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C9A96E, transparent);
+  margin: 0 auto;
+}
+
+/* ===== Vertical text ===== */
+.vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ===== Menu item hover ===== */
+.menu-row {
+  transition: background-color 0.2s ease;
+}
+
+.menu-row:hover {
+  background-color: rgba(201, 169, 110, 0.05);
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A96E;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4B97A;
+}
