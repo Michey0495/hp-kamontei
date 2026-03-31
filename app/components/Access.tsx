@@ -75,7 +75,7 @@ export default function Access() {
               style={{ border: "1px solid rgba(201,169,110,0.15)" }}
             >
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3310.5!2d133.5437!3d33.5594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z44GL44KC44KT5Lqt!5e0!3m2!1sja!2sjp!4v1"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1655.3!2d133.5437!3d33.5594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354e18ed7d5a4ccf%3A0x5b7b0c5e6f8a9d2e!2z6auY55-l55yM6auY55-l5biC44Gv44KK44G-44KE55S6Mi0zLTEz!5e0!3m2!1sja!2sjp!4v1"
                 width="100%"
                 height="100%"
                 style={{ border: 0, filter: "grayscale(0.3) contrast(1.1)" }}
